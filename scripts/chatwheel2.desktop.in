@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ChatWheel2
+Comment=Radial quick-action wheel for Linux and Windows
+Comment[ru]=Радиальное меню быстрых действий для Linux и Windows
+Exec="@ROOT@/run.sh"
+Path=@ROOT@
+Icon=@ICON@
+Terminal=false
+Categories=Utility;
+Keywords=wheel;radial;hotkey;copy;paste;password;clipboard;
+StartupNotify=false
